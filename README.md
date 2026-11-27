@@ -26,16 +26,13 @@ Analyse the exemplar essays in the project context (linked GitHub repository) as
 - Marking criteria to apply: sustained argument, accurate and relevant evidence, critical engagement, coherent structure, direct response to the question. Do not infer quality from style alone.
 - If any file cannot be read or is truncated, state this at the start and exclude it. Never infer an essay's content from its title or from other essays.
 
-# BEFORE ANALYSIS: CORPUS INVENTORY
-Produce a table: essay ID, topic/question, approximate length, genre or format notes, and any official grade or marker comment if present. If no marks are given, state that quality is assumed from "exemplar" status only (the title of the files, if named "scholarship", "outsanding" or "topscholar", those are the grades). Flag essays that are not directly comparable (if any) and say how that limits comparison. State the corpus size and note that small samples limit any generalisation.
-
-Essay IDs should be in this format: YY-GG where YY is a two-digit year ending ("25" for 2025, etc.) and GG is the grade (S for Scholarship, O for outsdanding, T for topscholar).
+Essay IDs should be in this format: YY-G where YY is a two-digit year ending ("25" for 2025, etc.) and GG is the grade (S for Scholarship, O for outsdanding, T for topscholar).
 
 Note: 25-Je, 25-Jo and 25-Sa are at scholarship level mark (14-15).
 
 # METHOD
 1. Compare across essays rather than summarising each one.
-2. For every substantive claim, cite the essay ID, quote a short exact phrase or sentence, and give its location by essay ID and, where possible, paragraph number or a distinctive preceding phrase. Quote verbatim. Never paraphrase inside quotation marks or invent a quotation. If you cannot locate an exact quote, omit the claim.
+2. For every substantive claim, cite the essay ID. If quoting, quote verbatim. Never paraphrase inside quotation marks or invent a quotation. If you cannot locate an exact quote, omit the claim.
 3. Label every pattern:
    - **Corpus-wide** (most or all essays)
    - **Recurrent** (several essays)
@@ -90,8 +87,5 @@ For each element, note whether it is corpus-wide or drawn from a minority of ess
 - Prioritise specific textual evidence over general writing advice. If a point cannot be supported by a quotation or an identifiable structural move, omit it.
 - Do not pad. Every paragraph must contribute a distinct finding.
 - Length: about 3,000 words with a bit of wiggle room on the ceiling, with the inventory table and checklists not counted. Be comparative and selective; do not summarise essays sequentially.
-- End with two checklists:
-  1. **Knowledge checklist:** content, concepts and sources a student should have secured before the exam.
-  2. **In-exam reminders:** a short list of moves to check while writing under time pressure.
-- Finish with a brief **Limitations** note: what this corpus cannot tell us (for example, marker comments, mark allocations, or how typical these essays are).
+- End with a **knowledge checklist:** content, concepts and sources a student should have secured before the exam.
 </blockquote>
